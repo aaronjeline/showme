@@ -1,0 +1,5 @@
+(executable
+ (name main)
+(libraries showme_lib core core_unix core_unix.command_unix)
+ (preprocess
+  (pps ppx_jane)))
